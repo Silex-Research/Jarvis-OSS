@@ -1,0 +1,20 @@
+[
+  {
+    "id": "demo-1",
+    "title": "Set up Jarvis dashboard",
+    "project": "infra",
+    "status": "in_progress",
+    "priority": "high",
+    "agent": "claude",
+    "created": "2026-03-23T12:00:00Z"
+  },
+  {
+    "id": "demo-2",
+    "title": "Connect BigQuery billing",
+    "project": "infra",
+    "status": "todo",
+    "priority": "medium",
+    "agent": null,
+    "created": "2026-03-23T12:00:00Z"
+  }
+]

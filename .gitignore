@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Environment & secrets
+.env
+.env.*
+*.p12
+*.pem
+*.key
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Session data
+**/history.jsonl
+**/debug/
+**/*.sqlite
+**/*.jsonl
+
+# Harness auth (if you add real configs)
+codex/auth.json
+gemini/oauth_creds.json
+gemini/state.json

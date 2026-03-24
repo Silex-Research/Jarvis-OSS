@@ -1,0 +1,32 @@
+[
+  {
+    "id": "claude",
+    "name": "Claude Code",
+    "role": "Primary AI Harness",
+    "status": "online",
+    "currentTask": "Building features",
+    "lastSeen": "2026-03-23T12:00:00Z",
+    "tokensUsed": 450000,
+    "tokenBudget": 1000000
+  },
+  {
+    "id": "codex",
+    "name": "Codex CLI",
+    "role": "OpenAI Agent",
+    "status": "offline",
+    "currentTask": null,
+    "lastSeen": null,
+    "tokensUsed": 0,
+    "tokenBudget": 500000
+  },
+  {
+    "id": "gemini",
+    "name": "Gemini CLI",
+    "role": "Google Agent",
+    "status": "offline",
+    "currentTask": null,
+    "lastSeen": null,
+    "tokensUsed": 0,
+    "tokenBudget": 500000
+  }
+]
