@@ -1,0 +1,12 @@
+# Review agent and editor configuration at any depth.
+.claude/ @GodEquation
+.gemini/ @GodEquation
+.cursor/ @GodEquation
+.codex/ @GodEquation
+.vscode/ @GodEquation
+AGENTS.md @GodEquation
+CLAUDE.md @GodEquation
+GEMINI.md @GodEquation
+# Includes workflows, local actions, setup scripts and this ownership file.
+/.github/ @GodEquation
+CODEOWNERS @GodEquation
